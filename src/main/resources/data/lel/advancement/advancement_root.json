@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "lel:living_experience"
+    },
+    "title": {
+      "translate": "advancement.lel.advancement_root.title"
+    },
+    "description": {
+      "translate": "advancement.lel.advancement_root.desc"
+    },
+    "background": "minecraft:textures/block/emerald_block.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "auto_unlock": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

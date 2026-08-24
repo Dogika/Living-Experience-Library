@@ -1,0 +1,19 @@
+{
+  "creativetab.lel.lel_tab": "Cocoa Lore",
+
+
+  "item.lel.experience_siphon": "Experience Siphon",
+  "death.attack.life_extraction": "%1$s extracted too much living experience",
+
+  "item.lel.living_experience": "Living Experience",
+
+  "item.lel.player_pearl": "Player Pearl",
+
+
+
+  "advancement.lel.advancement_root.title": "Living Experience Lib",
+  "advancement.lel.advancement_root.desc": "Explore the fundamental thing all living entities are made of.",
+
+  "advancement.lel.non_owner_teleportation.title": "Get Over Here!",
+  "advancement.lel.non_owner_teleportation.desc": "Have something or someone else teleport you via Player Pearl."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "lel:grindstone_unbinding",
+  "input": {
+    "item": "lel:player_pearl"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:ender_pearl"
+  }
+}

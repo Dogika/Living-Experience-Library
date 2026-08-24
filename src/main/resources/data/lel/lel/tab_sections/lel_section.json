@@ -1,0 +1,11 @@
+{
+  "priority": 1,
+  "sprite": "lel:banner",
+  "only_animate_on_hover": true,
+  "title": {
+    "text": "Living Experience Lib.",
+    "color": "0xFFFFFFFF",
+    "secondary_color": "0xFFAAAAAA",
+    "background": "0xAA000000"
+  }
+}

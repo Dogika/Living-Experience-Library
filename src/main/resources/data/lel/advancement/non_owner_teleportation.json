@@ -1,0 +1,28 @@
+{
+  "parent": "lel:advancement_root",
+  "display": {
+    "icon": {
+      "id": "lel:player_pearl"
+    },
+    "title": {
+      "translate": "advancement.lel.non_owner_teleportation.title"
+    },
+    "description": {
+      "translate": "advancement.lel.non_owner_teleportation.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "was_teleported": {
+      "trigger": "lel:external_pearl"
+    }
+  },
+  "requirements": [
+    [
+      "was_teleported"
+    ]
+  ]
+}

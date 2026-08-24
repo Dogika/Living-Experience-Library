@@ -1,0 +1,11 @@
+{
+  "type": "lel:essence_combine",
+  "base_ingredient": {
+    "item": "minecraft:ender_pearl"
+  },
+  "category": "equipment",
+  "result": {
+    "count": 1,
+    "id": "lel:player_pearl"
+  }
+}
